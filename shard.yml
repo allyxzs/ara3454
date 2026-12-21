@@ -1,0 +1,10 @@
+name: ara3454
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Succulents & Cacti Care Coach — plans a gentle care routine for succulent pots: sessions, minutes per plant and review time (ARA 3454, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara3454:
+    main: src/main.cr
