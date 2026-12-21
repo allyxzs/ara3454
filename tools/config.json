@@ -1,0 +1,33 @@
+{
+ "n": 3454,
+ "name": "Succulents & Cacti Care Coach",
+ "function": "plans a gentle care routine for succulent pots: sessions, minutes per plant and review time",
+ "palette": "#2dd4bf",
+ "layout": "bench",
+ "port": 34540,
+ "defaults": [
+  3.0,
+  10.0,
+  20.0,
+  20.0
+ ],
+ "result": [
+  0.5,
+  1.5,
+  6.0,
+  12.0
+ ],
+ "inputs": [
+  "Care sessions per week",
+  "Minutes per session",
+  "Plants to care for",
+  "Review / notes share (%)"
+ ],
+ "outputs": [
+  "Care hours per week",
+  "Minutes per plant per week",
+  "Review minutes per week",
+  "4-week sessions goal"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><rect x=\"48\" y=\"22\" width=\"24\" height=\"82\" rx=\"12\" fill=\"#2dd4bf\"/><path d=\"M48 56 H32 V38 M72 66 H88 V46\" fill=\"none\" stroke=\"#2dd4bf\" stroke-width=\"11\" stroke-linecap=\"round\"/></svg>"
+}
